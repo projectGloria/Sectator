@@ -45,3 +45,7 @@ lto = true
 opt-level = 3
 panic = "abort"
 strip = true
+
+[[bin]]
+name = "Sectator"
+path = "src/main.rs"
