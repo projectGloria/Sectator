@@ -1,0 +1,39 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-labelledby="title description">
+  <title id="title">Sectator</title>
+  <desc id="description">Search torrent indexes and manage downloads from one Windows app.</desc>
+  <defs>
+    <radialGradient id="glow" cx="0" cy="0.48" r="1" gradientTransform="translate(0 0) scale(0.57 1)">
+      <stop stop-color="#22d3ee" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="panel">
+      <rect x="0.5" y="0.5" width="1199" height="319" rx="18"/>
+    </clipPath>
+  </defs>
+  <rect x="0.5" y="0.5" width="1199" height="319" rx="18" fill="#111216" stroke="#262830"/>
+  <rect x="1" y="1" width="1198" height="318" rx="17" fill="url(#glow)"/>
+  <g clip-path="url(#panel)" fill="none" stroke="#22d3ee" stroke-opacity="0.22" stroke-width="1.5">
+    <path d="M888 320 1068 0"/>
+    <path d="M943 320 1123 0"/>
+    <path d="M998 320 1178 0"/>
+  </g>
+  <rect x="4" y="40" width="8" height="240" rx="4" fill="#22d3ee"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+    <text x="62" y="137" font-size="52" font-weight="800" fill="#22d3ee">Sectator</text>
+    <text x="62" y="180" font-size="22" fill="#D4D4D8">Search torrent indexes and manage downloads from one Windows app.</text>
+    <g font-size="16" fill="#E4E4E7">
+    <rect x="62" y="230" width="202" height="42" rx="10" fill="#181A20" stroke="#2C2F3A"/>
+    <circle cx="81" cy="251" r="5" fill="#22d3ee"/>
+    <text x="96" y="257">Parallel search</text>
+    <rect x="276" y="230" width="272" height="42" rx="10" fill="#181A20" stroke="#2C2F3A"/>
+    <circle cx="295" cy="251" r="5" fill="#22d3ee"/>
+    <text x="310" y="257">Infohash deduplication</text>
+    <rect x="560" y="230" width="182" height="42" rx="10" fill="#181A20" stroke="#2C2F3A"/>
+    <circle cx="579" cy="251" r="5" fill="#22d3ee"/>
+    <text x="594" y="257">Offline cache</text>
+    <rect x="754" y="230" width="242" height="42" rx="10" fill="#181A20" stroke="#2C2F3A"/>
+    <circle cx="773" cy="251" r="5" fill="#22d3ee"/>
+    <text x="788" y="257">Built-in downloader</text>
+    </g>
+  </g>
+</svg>
